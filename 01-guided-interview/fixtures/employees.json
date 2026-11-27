@@ -1,0 +1,8 @@
+[
+  { "id": "EMP-1001", "fullName": "Amara Okafor", "email": "amara.okafor@northbuild.example", "trade": "CARPENTER", "employmentType": "FULL_TIME", "hourlyRate": 42.5, "active": true },
+  { "id": "EMP-1002", "fullName": "Liam Chen", "email": "liam.chen@northbuild.example", "trade": "ELECTRICIAN", "employmentType": "FULL_TIME", "hourlyRate": 48, "active": true },
+  { "id": "EMP-1003", "fullName": "Sofia Martins", "email": "sofia.martins@northbuild.example", "trade": "LABOURER", "employmentType": "APPRENTICE", "hourlyRate": 26, "active": true },
+  { "id": "EMP-1004", "fullName": "Daniel Kowalski", "email": "dkowalski@kowalski-operating.example", "trade": "OPERATOR", "employmentType": "CONTRACTOR", "hourlyRate": 65, "active": true },
+  { "id": "EMP-1005", "fullName": "Priya Nair", "email": "priya.nair@northbuild.example", "trade": "SITE_MANAGER", "employmentType": "FULL_TIME", "hourlyRate": 55, "active": true },
+  { "id": "EMP-1006", "fullName": "Marcus Bell", "email": "marcus.bell@northbuild.example", "trade": "PLUMBER", "employmentType": "FULL_TIME", "hourlyRate": 46, "active": false }
+]

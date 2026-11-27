@@ -1,0 +1,12 @@
+{
+  "site_id": "SITE-RIVER",
+  "generated_at": "2026-03-16T06:00:00Z",
+  "records": [
+    { "entry_id": "TT-R-0001", "employee_ref": "EMP-1002", "project_code": "RIV-TOWER", "work_date": "2026-03-11", "minutes_worked": 480, "device": "mobile", "last_modified": "2026-03-11T22:31:00Z" },
+    { "entry_id": "TT-R-0002", "employee_ref": "EMP-1003", "project_code": "RIV-TOWER", "work_date": "2026-03-11", "minutes_worked": 450, "device": "kiosk", "last_modified": "2026-03-11T23:01:17Z" },
+    { "entry_id": "TT-R-0003", "employee_ref": "EMP-1005", "project_code": "RIV-TOWER", "work_date": "2026-03-12", "minutes_worked": 300, "device": "mobile", "last_modified": "2026-03-12T19:20:44Z" },
+    { "entry_id": "TT-R-0004", "employee_ref": "EMP-1004", "project_code": "RIV-TOWER", "work_date": "2026-03-12", "minutes_worked": "abc", "device": "kiosk", "last_modified": "2026-03-12T22:05:00Z" },
+    { "entry_id": "TT-R-0005", "employee_ref": "EMP-1001", "project_code": "RIV-PARKADE", "work_date": "2026-03-12", "minutes_worked": 480, "device": "kiosk", "last_modified": "2026-03-12T22:40:10Z" },
+    { "entry_id": "TT-R-0003", "employee_ref": "EMP-1005", "project_code": "RIV-TOWER", "work_date": "2026-03-12", "minutes_worked": 300, "device": "mobile", "last_modified": "2026-03-12T19:20:44Z" }
+  ]
+}

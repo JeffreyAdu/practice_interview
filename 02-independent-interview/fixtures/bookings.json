@@ -1,0 +1,7 @@
+[
+  { "id": "B-5001", "equipmentId": "EQ-101", "projectId": "P-100", "start": "2026-03-02", "end": "2026-03-13", "status": "CONFIRMED", "requestedBy": "helen.ward" },
+  { "id": "B-5002", "equipmentId": "EQ-101", "projectId": "P-200", "start": "2026-03-23", "end": "2026-04-03", "status": "CONFIRMED", "requestedBy": "omar.haddad" },
+  { "id": "B-5003", "equipmentId": "EQ-101", "projectId": "P-300", "start": "2026-03-16", "end": "2026-03-20", "status": "CANCELLED", "requestedBy": "priya.nair" },
+  { "id": "B-5004", "equipmentId": "EQ-103", "projectId": "P-200", "start": "2026-03-09", "end": "2026-03-27", "status": "CONFIRMED", "requestedBy": "omar.haddad" },
+  { "id": "B-5005", "equipmentId": "EQ-105", "projectId": "P-100", "start": "2026-03-16", "end": "2026-03-18", "status": "TENTATIVE", "requestedBy": "helen.ward" }
+]

@@ -1,0 +1,9 @@
+[
+  { "id": "EQ-101", "assetTag": "CAV-EX-201", "category": "EXCAVATOR", "model": "CAT 320", "status": "IN_SERVICE", "engineHours": 4890, "engineHoursRecordedAt": "2026-03-14T18:00:00Z", "serviceIntervalHours": 500, "lastServiceEngineHours": 4500 },
+  { "id": "EQ-102", "assetTag": "CAV-EX-202", "category": "EXCAVATOR", "model": "Komatsu PC210", "status": "IN_SERVICE", "engineHours": 6120, "engineHoursRecordedAt": "2026-03-14T18:00:00Z", "serviceIntervalHours": 500, "lastServiceEngineHours": 5500 },
+  { "id": "EQ-103", "assetTag": "CAV-CR-310", "category": "CRANE", "model": "Liebherr LTM 1090", "status": "IN_SERVICE", "engineHours": 2210, "engineHoursRecordedAt": "2026-03-14T18:00:00Z", "serviceIntervalHours": 250, "lastServiceEngineHours": 2000 },
+  { "id": "EQ-104", "assetTag": "CAV-LD-415", "category": "LOADER", "model": "Volvo L90H", "status": "OUT_OF_SERVICE", "engineHours": 8300, "engineHoursRecordedAt": "2026-03-15T07:30:00Z", "serviceIntervalHours": 500, "lastServiceEngineHours": 7800 },
+  { "id": "EQ-105", "assetTag": "CAV-TH-520", "category": "TELEHANDLER", "model": "JLG 1055", "status": "IN_SERVICE", "engineHours": 1475, "engineHoursRecordedAt": "2026-03-14T18:00:00Z", "serviceIntervalHours": 250, "lastServiceEngineHours": 1250 },
+  { "id": "EQ-106", "assetTag": "CAV-GN-610", "category": "GENERATOR", "model": "Atlas Copco QAS 150", "status": "RETIRED", "engineHours": 21950, "engineHoursRecordedAt": "2025-11-02T16:00:00Z", "serviceIntervalHours": 500, "lastServiceEngineHours": 21500 },
+  { "id": "EQ-107", "assetTag": "CAV-EX-203", "category": "EXCAVATOR", "model": "CAT 320", "status": "IN_SERVICE", "engineHours": 12, "engineHoursRecordedAt": null, "serviceIntervalHours": 500, "lastServiceEngineHours": 0 }
+]

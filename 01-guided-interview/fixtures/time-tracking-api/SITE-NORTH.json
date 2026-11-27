@@ -1,0 +1,15 @@
+{
+  "site_id": "SITE-NORTH",
+  "generated_at": "2026-03-16T06:00:00Z",
+  "records": [
+    { "entry_id": "TT-N-0001", "employee_ref": "EMP-1001", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-09", "minutes_worked": 480, "device": "kiosk", "last_modified": "2026-03-09T23:02:11Z" },
+    { "entry_id": "TT-N-0002", "employee_ref": "EMP-1002", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-09", "minutes_worked": "510", "device": "kiosk", "last_modified": "2026-03-09T23:05:40Z" },
+    { "entry_id": "TT-N-0003", "employee_ref": " emp-1003 ", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-09", "minutes_worked": 420, "device": "mobile", "last_modified": "2026-03-10T01:14:09Z" },
+    { "entry_id": "TT-N-0004", "employee_ref": "EMP-1004", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-10", "minutes_worked": 600, "device": "kiosk", "last_modified": "2026-03-10T22:48:53Z" },
+    { "entry_id": "TT-N-0002", "employee_ref": "EMP-1002", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-09", "minutes_worked": 540, "device": "kiosk", "last_modified": "2026-03-10T08:15:00Z" },
+    { "entry_id": "TT-N-0005", "employee_ref": "EMP-1001", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-10", "minutes_worked": null, "device": "kiosk", "last_modified": "2026-03-10T23:00:02Z" },
+    { "entry_id": "TT-N-0006", "employee_ref": "EMP-1005", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-10", "minutes_worked": 1200, "device": "mobile", "last_modified": "2026-03-11T02:30:00Z" },
+    { "entry_id": "TT-N-0007", "employee_ref": "EMP-9999", "project_code": "HWY7-BRIDGE", "work_date": "2026-03-11", "minutes_worked": 450, "device": "kiosk", "last_modified": "2026-03-11T22:10:31Z" },
+    { "entry_id": "TT-N-0008", "employee_ref": "EMP-1001", "project_code": "HWY7-BRIDGE", "work_date": "2026-12-01", "minutes_worked": 480, "device": "mobile", "last_modified": "2026-03-12T07:45:00Z" }
+  ]
+}

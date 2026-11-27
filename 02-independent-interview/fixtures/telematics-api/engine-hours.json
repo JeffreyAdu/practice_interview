@@ -1,0 +1,32 @@
+{
+  "CAV-EX-201": {
+    "status": 200,
+    "delayMs": 30,
+    "body": { "asset_tag": "CAV-EX-201", "engine_hours": 4962.5, "recorded_at": "2026-03-16T05:40:00Z", "source": "OEM-ISO15143" }
+  },
+  "CAV-EX-202": {
+    "status": 500,
+    "delayMs": 15,
+    "body": { "error": "INTERNAL_ERROR", "message": "Upstream OEM gateway timeout" }
+  },
+  "CAV-CR-310": {
+    "status": 200,
+    "delayMs": 20,
+    "body": { "asset_tag": "CAV-CR-310", "engine_hours": 1980, "recorded_at": "2026-03-16T05:10:00Z", "source": "OEM-ISO15143" }
+  },
+  "CAV-LD-415": {
+    "status": 200,
+    "delayMs": 25,
+    "body": { "asset_tag": "CAV-LD-415", "engine_hours": 8300, "recorded_at": "2026-03-13T22:00:00Z", "source": "OEM-ISO15143" }
+  },
+  "CAV-TH-520": {
+    "status": 200,
+    "delayMs": 35,
+    "body": { "asset_tag": "CAV-TH-520", "engine_hours": 1501, "recorded_at": "2026-03-16T06:05:00Z", "source": "OEM-ISO15143" }
+  },
+  "CAV-GN-610": {
+    "status": 200,
+    "delayMs": 10,
+    "body": { "asset_tag": "CAV-GN-610", "engine_hours": 21950, "recorded_at": "2025-11-02T16:00:00Z", "source": "OEM-ISO15143" }
+  }
+}

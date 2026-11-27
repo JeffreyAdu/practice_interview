@@ -1,0 +1,5 @@
+[
+  { "id": "M-7001", "equipmentId": "EQ-101", "type": "SCHEDULED_SERVICE", "status": "PLANNED", "start": "2026-03-19", "end": "2026-03-20" },
+  { "id": "M-7002", "equipmentId": "EQ-102", "type": "REPAIR", "status": "COMPLETED", "start": "2026-03-10", "end": "2026-03-12" },
+  { "id": "M-7003", "equipmentId": "EQ-104", "type": "REPAIR", "status": "IN_PROGRESS", "start": "2026-03-12", "end": "2026-03-31" }
+]

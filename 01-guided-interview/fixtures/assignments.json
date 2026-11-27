@@ -1,0 +1,9 @@
+[
+  { "employeeId": "EMP-1001", "projectId": "P-100", "role": "CARPENTER", "allocationPercent": 100, "startDate": "2026-01-12", "endDate": null },
+  { "employeeId": "EMP-1002", "projectId": "P-100", "role": "ELECTRICIAN", "allocationPercent": 60, "startDate": "2026-01-12", "endDate": null },
+  { "employeeId": "EMP-1002", "projectId": "P-200", "role": "ELECTRICIAN", "allocationPercent": 40, "startDate": "2026-02-02", "endDate": "2026-04-30" },
+  { "employeeId": "EMP-1003", "projectId": "P-200", "role": "LABOURER", "allocationPercent": 50, "startDate": "2026-02-02", "endDate": null },
+  { "employeeId": "EMP-1004", "projectId": "P-100", "role": "OPERATOR", "allocationPercent": 50, "startDate": "2026-03-02", "endDate": "2026-05-29" },
+  { "employeeId": "EMP-1005", "projectId": "P-100", "role": "SITE_MANAGER", "allocationPercent": 50, "startDate": "2026-01-12", "endDate": null },
+  { "employeeId": "EMP-1005", "projectId": "P-200", "role": "SITE_MANAGER", "allocationPercent": 50, "startDate": "2026-02-02", "endDate": null }
+]

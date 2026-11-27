@@ -1,0 +1,6 @@
+[
+  { "id": "P-100", "code": "HWY7-BRIDGE", "name": "Highway 7 Overpass Rehabilitation", "siteId": "SITE-NORTH", "status": "ACTIVE", "labourBudget": 250000, "startDate": "2026-01-12", "endDate": "2026-09-30" },
+  { "id": "P-200", "code": "RIV-TOWER", "name": "Riverside Mixed-Use Tower", "siteId": "SITE-RIVER", "status": "ACTIVE", "labourBudget": 480000, "startDate": "2026-02-02", "endDate": null },
+  { "id": "P-300", "code": "HBR-WAREHOUSE", "name": "Harbour Logistics Warehouse", "siteId": "SITE-HARBOUR", "status": "PLANNED", "labourBudget": 150000, "startDate": "2026-06-01", "endDate": null },
+  { "id": "P-400", "code": "ELM-SCHOOL", "name": "Elm Street School Renovation", "siteId": "SITE-ELM", "status": "COMPLETE", "labourBudget": 90000, "startDate": "2025-05-05", "endDate": "2025-12-19" }
+]
